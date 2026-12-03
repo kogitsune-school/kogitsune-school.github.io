@@ -20,7 +20,7 @@
 - `assets/brand` … 公式ロゴ・キャラクター(本部支給データ)
 
 ## 公開先
-- URL: https://ued-yusuke.github.io/kogitsune-omise/ (リポジトリ ued-yusuke/kogitsune-omise、GitHub Pages・main の / )
+- URL: https://kogitsune-school.github.io/ (リポジトリ kogitsune-school/kogitsune-school.github.io・組織 kogitsune-school、GitHub Pages・main の / )
 - 上げるファイルは `.gitignore` で選んでいる(`_preview`・`tools`・`_illust_export` は上げない)
 - 直したら、このフォルダで `git add -A && git commit -m "内容" && git push`。1〜2分で反映される
 - いまは検索に出さない設定(`index.html` の `<meta name="robots" content="noindex,nofollow">`)。西澤さんの確認がすんだら、この1行を消して push する
